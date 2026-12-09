@@ -1,0 +1,9 @@
+streamlit==1.52.2
+pdfplumber==0.11.8
+langchain==1.2.0
+langchain-google-genai==4.2.6
+langchain-community
+langchain-text-splitters
+google-generativeai==0.8.5
+faiss-cpu==1.13.2
+langchain-core
