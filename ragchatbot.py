@@ -23,7 +23,7 @@ load_dotenv()
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
 
 #Header / title shows at the page
-st.header("My First RAG Chatbot")
+st.header("RAG Chatbot: Chat with Your PDF Documents.")
 
 if not GOOGLE_API_KEY:
     st.error("GOOGLE_API_KEY not found. Add it to your .env file and restart the app.")
